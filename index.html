@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idea Finder: find the right tool for your idea</title>
+<meta name="description" content="Search 103 tools for finding startup and app ideas from real user problems.">
+<meta property="og:title" content="Idea Finder">
+<meta property="og:description" content="Search 103 tools for finding startup and app ideas.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Serif:ital@1&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f5;--card:#ffffff;--ink:#221a16;--muted:#665f5a;--line:#e4e1dd;--accent:#ff8a1f;--coral:#d7263d;--sun:#ffc43d;--peach:#f6dfc8;--forest:#7a3b1d;
+--head:'Bricolage Grotesque','Arial Black',system-ui,sans-serif;--serif:'Instrument Serif',Georgia,serif}
+html.dark{--bg:#171311;--card:#231d1a;--ink:#f8f3ef;--muted:#b5aca5;--line:#3b322d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Manrope,system-ui,sans-serif;overflow-x:hidden}
+.wrap{max-width:1256px;margin:auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.035em;line-height:1}
+em{font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
+.bar{background:#221a16;color:#fff;text-align:center;font-size:13px;padding:8px 16px}.bar a{color:var(--accent);margin-left:8px;font-weight:700}
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:12px}
+.logo{font:800 23px var(--head);text-decoration:none;color:inherit;letter-spacing:-.04em}.logo em{font-size:27px}
+nav{display:flex;gap:32px}nav a{color:var(--muted);text-decoration:none;font-size:14px}nav a:hover{color:var(--ink)}
+.right{display:flex;gap:10px}
+/* 3D: buttons only */
+.btn{--edge:#000;border:0;cursor:pointer;font:700 14px Manrope,system-ui,sans-serif;border-radius:99px;padding:12px 22px;background:#221a16;color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:10px;box-shadow:0 5px 0 var(--edge);transform:translateY(0);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--edge)}
+.btn:active{transform:translateY(5px);box-shadow:0 0 0 var(--edge)}
+.btn{--edge:#5c4a40}.btn.accent{background:var(--accent);color:#221a16;--edge:#b85a00}
+.btn.light{background:var(--card);color:var(--ink);--edge:var(--line)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.hero{background:radial-gradient(circle at 88% 45%,rgba(255,138,31,.35),transparent 38%),radial-gradient(circle at 0 70%,rgba(255,196,61,.18),transparent 35%);padding:64px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+h1{font-size:clamp(40px,7.4vw,96px);line-height:.92}
+h1 mark{background:linear-gradient(transparent 68%,var(--accent) 68%,var(--accent) 92%,transparent 92%);color:inherit}
+html.dark h1 mark{background:none;color:var(--accent)}
+h1 em{display:block;font-size:1.02em}
+.lead{color:var(--muted);font-size:18px;max-width:500px;margin:24px 0 28px}
+form{display:flex;gap:8px;background:var(--card);border:2px solid var(--ink);border-radius:99px;padding:7px 7px 12px 7px;max-width:580px;align-items:center}
+form input{flex:1;min-width:0;border:0;background:none;color:inherit;font:500 16px Manrope,system-ui,sans-serif;padding:8px 18px;outline:none}
+form:focus-within{box-shadow:0 0 0 4px var(--accent)}
+.quick{display:flex;flex-wrap:wrap;gap:10px 8px;margin-top:20px;max-width:600px}
+.quick .btn{padding:7px 15px;font-size:13px;border:1px solid var(--line);box-shadow:0 4px 0 var(--edge)}
+.art{position:relative;height:520px}
+.arch{position:absolute;inset:30px 50px 0;background:#221a16;border-radius:220px 220px 32px 32px}
+.screen{position:absolute;left:50%;top:100px;width:230px;margin-left:-115px;bottom:-1px;background:var(--forest);border:8px solid #22251e;border-bottom:0;border-radius:32px 32px 0 0;padding:28px 18px;color:#fff}
+.screen h3{font-size:34px}.screen h3 em{display:block;color:var(--accent);font-size:42px}
+.screen i{display:block;background:#ffffff;color:#221a16;border-radius:14px;padding:10px 14px;margin-top:12px;font-style:normal;font-weight:700;font-size:13px}
+.float{position:absolute;background:var(--card);border-radius:22px;padding:18px 20px;box-shadow:0 18px 40px rgba(0,0,0,.16)}
+.f1{left:0;top:40px;transform:rotate(-5deg)}.f1 b{font:800 44px/1 var(--head);display:block}
+.f2{right:0;top:170px;transform:rotate(6deg)}.dots{display:flex;gap:6px;margin-top:8px}.dots span{width:24px;height:24px;border-radius:50%}
+.float small{color:var(--muted);font-weight:700}
+section.pad{padding:80px 0}
+.title{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:end;margin-bottom:36px}
+h2{font-size:clamp(40px,5.4vw,70px)}h2 em{display:block}
+.title p{color:var(--muted)}
+#results{display:none;border-top:1px solid var(--line)}
+#results h2{font-size:clamp(30px,4vw,46px)}
+#status{margin:8px 0 26px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:24px}
+.tool h3{font-size:23px;margin-bottom:8px}.tool .use{font-weight:700;font-size:14px}.tool .desc{color:var(--muted);font-size:14px;margin-top:10px}
+.tool{display:flex;flex-direction:column;align-items:flex-start}.visit{margin-top:auto;padding:9px 18px;font-size:13px}.tool .desc{margin-bottom:18px}.tool.pick{grid-column:1/-1;background:var(--accent);border-color:var(--accent);color:#221a16;padding:34px}
+.tool.pick h3{font-size:clamp(32px,5vw,56px)}.tool.pick .desc{color:#2e1d10;font-size:16px}.tool.pick strong{display:block;margin-bottom:10px;font:400 24px var(--serif);font-style:italic}
+#more{margin-top:30px}
+.posters{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.poster{border:0;cursor:pointer;text-align:left;border-radius:28px;min-height:270px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;font-family:inherit;color:#221a16;background:var(--c);--edge:rgba(0,0,0,.3);box-shadow:0 6px 0 var(--edge);transition:transform .15s,box-shadow .15s}
+.poster:hover{transform:translateY(-3px);box-shadow:0 9px 0 var(--edge)}.poster:active{transform:translateY(6px);box-shadow:0 0 0 var(--edge)}
+.poster:first-child{color:#fff}.poster b{font:800 34px/1 var(--head);letter-spacing:-.04em}.poster b em{display:block;font-size:40px}
+.poster span{font-weight:700;font-size:14px}
+.method{background:#221a16;color:#fbf7f3}.method h2 em{color:var(--accent)}.method .title p{color:#b5aca5}
+.method ol{list-style:none;background:#ffffff;color:#221a16;border-radius:30px;padding:10px 32px}
+.method li{display:grid;grid-template-columns:56px 1fr;padding:24px 0;border-bottom:1px solid #e4e1dd}.method li:last-child{border:0}
+.method li b{width:40px;height:40px;border-radius:12px;background:var(--accent);display:grid;place-items:center}
+.method li h3{font-size:22px}.method li p{color:#665f5a;font-size:14px;margin-top:6px}
+details{border-bottom:1px solid var(--line);padding:22px 0}summary{cursor:pointer;font:800 21px var(--head)}details p{color:var(--muted);margin-top:10px}
+.cta{background:var(--accent);color:#221a16;text-align:center;padding:96px 0}.cta h2 em{display:inline}.cta p{margin:20px auto 30px;max-width:460px}
+footer{background:#221a16;color:#b5aca5;padding:50px 0 0;overflow:hidden;font-size:14px}
+.giant{font:800 clamp(60px,16.5vw,230px)/.8 var(--head);letter-spacing:-.06em;color:#31261f;text-align:center;white-space:nowrap;margin-top:40px}
+@media(max-width:900px){nav{display:none}.hero .wrap,.title{grid-template-columns:minmax(0,1fr)}.grid,.posters{grid-template-columns:repeat(2,1fr)}.art{max-width:460px;width:100%;margin:auto}}
+@media(max-width:560px){h1{font-size:12.5vw}.hero{padding:36px 0 56px}.grid,.posters{grid-template-columns:1fr}.poster{min-height:170px}.art{height:460px}.f2{top:330px}.arch{inset:30px 20px 0}.right .accent{display:none}form .btn{padding:11px 16px}.method ol{padding:6px 20px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="bar">103 tools, free to search, no sign-up.<a href="#q">Start searching ↗</a></div>
+<header><div class="wrap">
+<a class="logo" href="#">Idea<em>Finder</em></a>
+<nav><a href="#browse">Categories</a><a href="#method">48-hour method</a><a href="#faq">Questions</a></nav>
+<div class="right"><button class="btn light" id="theme" type="button">Dark</button><a class="btn accent" href="#q">Find a tool ↗</a></div>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div>
+<h1>Find the <mark>pain.</mark><em>Build the fix.</em></h1>
+<p class="lead">Tell us what you need help with. We will show you a tool to start with, and others worth a look.</p>
+<form id="form" role="search">
+<input id="q" type="search" placeholder="Try: marketing my app" aria-label="What do you need help with?" autocomplete="off">
+<button class="btn">Search ↗</button>
+</form>
+<div class="quick" id="quick"></div>
+</div>
+<div class="art" aria-hidden="true">
+<div class="arch"></div>
+<div class="screen"><h3>Ask.<em>then build.</em></h3><i>SparkToro</i><i>Google Trends</i><i>Tally.so</i><i>F5Bot</i></div>
+<div class="float f1"><small>Tools inside</small><b>103</b></div>
+<div class="float f2"><small>8 categories</small><div class="dots"><span style="background:#ff8a1f"></span><span style="background:#d7263d"></span><span style="background:#ffc43d"></span><span style="background:#7a3b1d"></span></div></div>
+</div>
+</div></section>
+<section class="pad" id="results"><div class="wrap">
+<h2 id="rtitle"></h2><p id="status" role="status"></p>
+<div class="grid" id="grid"></div>
+<button class="btn" id="more" type="button">Show more</button>
+</div></section>
+<section class="pad" id="browse"><div class="wrap">
+<div class="title"><h2>Start with a problem.<em>Find your tool.</em></h2><p>Not sure what to type? Pick an area and see its tools.</p></div>
+<div class="posters" id="posters"></div>
+</div></section>
+<section class="pad method" id="method"><div class="wrap">
+<div class="title"><h2>Two days.<em>One clear idea.</em></h2><p>Four steps that end with real people, not guesses.</p></div>
+<ol>
+<li><b>1</b><div><h3>Collect recurring complaints</h3><p>Read communities and reviews. Keep the problems that come up again and again.</p></div></li>
+<li><b>2</b><div><h3>Check demand and spending</h3><p>See whether people search for it and already pay for a fix.</p></div></li>
+<li><b>3</b><div><h3>Pick one key feature</h3><p>Choose the single feature that solves the problem.</p></div></li>
+<li><b>4</b><div><h3>Test with real buyers</h3><p>Show a simple page and ask for a sign-up or pre-order.</p></div></li>
+</ol>
+</div></section>
+<section class="pad" id="faq"><div class="wrap">
+<div class="title"><h2>Questions?<em>Answered.</em></h2></div>
+<details><summary>Is Idea Finder free?</summary><p>Searching this site is free. Some listed tools are paid, so check their official websites.</p></details>
+<details><summary>How is “Our pick” chosen?</summary><p>It is our own suggestion for that topic, not a test result or a rating.</p></details>
+<details><summary>Are the details up to date?</summary><p>Tools can change. Check each official website before relying on them.</p></details>
+</div></section>
+<section class="cta"><div class="wrap"><h2>Stop guessing. <em>Start searching.</em></h2><p>Your next idea may already be written down as someone's complaint.</p><a class="btn" href="#q">Find a tool ↗</a></div></section>
+</main>
+<footer><div class="wrap">Idea Finder. A directory of tools for finding startup and app ideas.<div class="giant" aria-hidden="true">IdeaFinder</div></div></footer>
+<script>
+const TOOLS = [
+/* --- Social & Reddit (14) --- */
+{ name:'GummySearch', cat:'social', use:'Audience and market research (old Reddit version closed, 2.0 announced)', desc:'Finds pain points and common questions in online communities. The old Reddit version closed; 2.0 is announced.' },
+{ name:'Syften', cat:'social', use:'Keyword alerts across forums', desc:'Sends alerts when your chosen words appear on forums, so you can reply to people early.' },
+{ name:'F5Bot', cat:'social', use:'Free Reddit and HN alerts', desc:'Emails you when a keyword is mentioned on Reddit or Hacker News. Useful for free background monitoring.' },
+{ name:'SparkToro', cat:'social', use:'Audience and channel research', desc:'Shows which websites, channels and accounts your audience follows, so you know where to reach them.' },
+{ name:'Brand24', cat:'social', use:'Sentiment monitoring', desc:'Tracks mentions of a brand online and shows whether people are talking positively or negatively.' },
+{ name:'Mention', cat:'social', use:'Competitor complaint tracking', desc:'Follows what people say about competitors, including complaints you could solve.' },
+{ name:'Subreddit Stats', cat:'social', use:'Subreddit growth and activity', desc:'Shows how active and fast-growing a subreddit is before you spend time on it.' },
+{ name:'Anvaka Reddit Map', cat:'social', use:'Related subreddit graph', desc:'Draws a map of related subreddits, helping you discover nearby niches.' },
+{ name:'Social Searcher', cat:'social', use:'Search across social networks', desc:'Searches public posts on several social networks at once.' },
+{ name:'BuzzSumo', cat:'social', use:'Popular topics and questions', desc:'Shows which topics and questions get the most attention, so you can spot what people care about.' },
+{ name:'Awario', cat:'social', use:'Social listening and leads', desc:'Listens for posts where people ask for recommendations or complain about a product.' },
+{ name:'Hootsuite Insights', cat:'social', use:'Conversation analysis', desc:'Helps teams monitor and analyse large volumes of social conversations.' },
+{ name:'X Advanced Search', cat:'social', use:'Find complaint phrases', desc:'Uses search filters to find popular posts such as "I would pay for this".' },
+{ name:'IdeaPicker.io', cat:'social', use:'Reddit pain point database', desc:'Collects problems from Reddit and presents them as possible product ideas.' },
+
+/* --- Reviews & Churn (12) --- */
+{ name:'G2', cat:'reviews', use:'B2B software dislikes', desc:'Read what business buyers dislike about software to find missing features.' },
+{ name:'Capterra', cat:'reviews', use:'Small business software cons', desc:'Reviews from smaller businesses that show pricing and usability complaints.' },
+{ name:'TrustRadius', cat:'reviews', use:'Detailed enterprise reviews', desc:'Long, detailed reviews that explain where business software falls short.' },
+{ name:'GetApp', cat:'reviews', use:'Feature and usability comparison', desc:'Compares software side by side on features, ease of use and support.' },
+{ name:'AppFollow', cat:'reviews', use:'Mobile app review tagging', desc:'Organises mobile app reviews into themes such as bugs and feature requests.' },
+{ name:'App Annie (data.ai)', cat:'reviews', use:'Mobile app market data', desc:'Mobile app market data for finding popular categories. Now part of Sensor Tower.' },
+{ name:'Sensor Tower', cat:'reviews', use:'App download and revenue estimates', desc:'Estimates app downloads and revenue, helping you judge whether a niche earns money.' },
+{ name:'Shopify App Store', cat:'reviews', use:'Merchant plugin complaints', desc:'Shows what store owners complain about in existing plugins.' },
+{ name:'Trustpilot', cat:'reviews', use:'Consumer service complaints', desc:'Customer reviews that reveal problems with support, refunds and hidden fees.' },
+{ name:'Amazon 1-Star Reviews', cat:'reviews', use:'Physical product flaws', desc:'Low-star reviews show what buyers wish a physical product did better.' },
+{ name:'Chattermill', cat:'reviews', use:'Customer feedback themes', desc:'Groups large amounts of customer feedback into themes and root causes.' },
+{ name:'ReviewMeta', cat:'reviews', use:'Fake review checks', desc:'Checks product reviews for suspicious patterns that may inflate ratings.' },
+
+/* --- Search & SEO (14) --- */
+{ name:'Google Trends', cat:'search', use:'Search interest over time', desc:'Shows whether interest in a topic is rising, falling or only a short spike.' },
+{ name:'Glimpse', cat:'search', use:'Search volume on Google Trends', desc:'Adds search volume estimates and related questions to Google Trends.' },
+{ name:'Treendly', cat:'search', use:'Rising niche trends', desc:'Highlights niche topics and products that are starting to grow.' },
+{ name:'Pinterest Trends', cat:'search', use:'Upcoming consumer interest', desc:'Shows what people are planning for, useful for lifestyle and design ideas.' },
+{ name:'AnswerThePublic', cat:'search', use:'Autocomplete questions', desc:'Turns one keyword into the questions people type into search engines.' },
+{ name:'AlsoAsked', cat:'search', use:'People Also Ask trees', desc:'Shows how Google\'s "People also ask" questions connect to each other.' },
+{ name:'QuestionDB', cat:'search', use:'Forum questions', desc:'Collects questions from online communities about your topic.' },
+{ name:'Keyword Surfer', cat:'search', use:'Search volume in Google', desc:'Shows estimated search volume directly on the Google results page.' },
+{ name:'Ahrefs Keywords Explorer', cat:'search', use:'Keyword research', desc:'Researches keywords and difficulty, including "alternative to" searches.' },
+{ name:'LowFruits.io', cat:'search', use:'Weak competition keywords', desc:'Finds searches where current results are weak and easier to compete with.' },
+{ name:'Keyword Chef', cat:'search', use:'Buyer intent keywords', desc:'Filters keywords to find searches from people close to buying.' },
+{ name:'Semrush', cat:'search', use:'Keyword gap analysis', desc:'Compares competitors to show which search terms you are missing.' },
+{ name:'SpyFu', cat:'search', use:'Competitor ad history', desc:'Shows which keywords and ads competitors have used over time.' },
+{ name:'Similarweb', cat:'search', use:'Website traffic analysis', desc:'Estimates a website\'s traffic and where its visitors come from.' },
+
+/* --- Idea Databases (14) --- */
+{ name:'Exploding Topics', cat:'ideas', use:'Early trend detection', desc:'Spots topics and products gaining interest before they become mainstream.' },
+{ name:'Trends.vc', cat:'ideas', use:'Short market reports', desc:'Short reports on new markets, with examples, opportunities and risks.' },
+{ name:'Trends.co', cat:'ideas', use:'Analyst research and community', desc:'Research and discussion about emerging business trends.' },
+{ name:'Starter Story', cat:'ideas', use:'Founder case studies', desc:'Founder interviews explaining how their businesses started and grew.' },
+{ name:'Failory', cat:'ideas', use:'Startup failure stories', desc:'Stories of failed startups, so you can avoid the same mistakes.' },
+{ name:'Niche Pursuits', cat:'ideas', use:'Niche business ideas', desc:'Articles and interviews about small, focused online businesses.' },
+{ name:'UnderTheRadar', cat:'ideas', use:'Low competition SaaS briefs', desc:'Short briefs on software niches with less competition.' },
+{ name:'Kern.al', cat:'ideas', use:'Community startup ideas', desc:'A community where people share startup ideas and get early feedback.' },
+{ name:'IdeaBrowser', cat:'ideas', use:'Daily startup concepts', desc:'Publishes startup ideas with scores and suggested next steps.' },
+{ name:'Nugget.one', cat:'ideas', use:'B2B problem library', desc:'A library of business problems that could become products.' },
+{ name:'HalfBaked', cat:'ideas', use:'Weekly product ideas', desc:'Regular short briefs that turn a problem into a small product idea.' },
+{ name:'SaaS Ideas DB', cat:'ideas', use:'Micro SaaS directory', desc:'A categorised list of small software ideas and existing models.' },
+{ name:'YC Request for Startups', cat:'ideas', use:'Problems YC wants solved', desc:'Y Combinator\'s published list of problems it wants founders to solve.' },
+{ name:'Product Hunt', cat:'ideas', use:'New launches and feedback', desc:'New products launch daily; comments show what users want improved.' },
+
+/* --- AI Tools (13) --- */
+{ name:'ValidatorAI', cat:'ai', use:'Idea critique', desc:'Gives quick criticism of your idea and questions your assumptions.' },
+{ name:'DimeADozen', cat:'ai', use:'Business validation reports', desc:'Creates a business report covering market, competitors and customers.' },
+{ name:'Preuve AI', cat:'ai', use:'Source-linked viability checks', desc:'Checks an idea\'s viability and links to the sources it used.' },
+{ name:'FounderPal', cat:'ai', use:'Positioning ideas', desc:'Helps define your target user, their problem and your message.' },
+{ name:'CheckMyIdea', cat:'ai', use:'Quick feasibility check', desc:'A quick first check of whether an idea is worth exploring.' },
+{ name:'IdeaBuddy', cat:'ai', use:'Business planning', desc:'Guides you through a business plan and basic financial estimates.' },
+{ name:'Vizologi', cat:'ai', use:'Business model ideas', desc:'Suggests business models by combining ideas from existing companies.' },
+{ name:'Kraftful AI', cat:'ai', use:'Turns feedback into product specs', desc:'Turns reviews and feedback into feature requests and user stories.' },
+{ name:'Enterpret', cat:'ai', use:'Customer feedback analysis', desc:'Analyses support tickets and reviews to find recurring problems.' },
+{ name:'Viable', cat:'ai', use:'Ask questions about feedback', desc:'Lets you ask plain-language questions about collected feedback.' },
+{ name:'Perplexity Pro', cat:'ai', use:'Cited market research', desc:'Researches a market and shows citations you can check.' },
+{ name:'Claude Projects', cat:'ai', use:'Interview transcript analysis', desc:'Summarises interview notes and finds repeated needs.' },
+{ name:'Apify', cat:'ai', use:'Web scraping automation', desc:'Automates collecting public web data, such as reviews. Follow each site\'s rules.' },
+
+/* --- Marketplaces & Revenue (12) --- */
+{ name:'Acquire.com', cat:'market', use:'SaaS businesses for sale', desc:'Lists software businesses for sale with their financial details.' },
+{ name:'Flippa', cat:'market', use:'Apps and sites for sale', desc:'Marketplace for apps and websites, showing what kinds of products sell.' },
+{ name:'Empire Flippers', cat:'market', use:'Vetted online businesses', desc:'Sells reviewed online businesses, useful for studying profitable niches.' },
+{ name:'Microns.io', cat:'market', use:'Small SaaS listings', desc:'Lists small software products that are for sale.' },
+{ name:'TinyAcquisitions', cat:'market', use:'Side projects for sale', desc:'Small side projects for sale, showing early signs of demand.' },
+{ name:'Quiet Light', cat:'market', use:'SaaS brokerage insights', desc:'A brokerage whose material explains what makes a software business valuable.' },
+{ name:'BigIdeasDB', cat:'market', use:'Complaints and revenue data', desc:'Links user complaints with business and revenue data.' },
+{ name:'TrustMRR', cat:'market', use:'Verified revenue leaderboard', desc:'Ranks startups by revenue verified through payment data.' },
+{ name:'Indie Hackers', cat:'market', use:'Founder revenue stories', desc:'Founders share their progress, revenue and lessons.' },
+{ name:'AppSumo', cat:'market', use:'Lifetime deal demand', desc:'Deals on new software; reviews and questions show what buyers want.' },
+{ name:'Gumroad Discover', cat:'market', use:'Popular templates and tools', desc:'Shows popular templates and small digital tools people buy.' },
+{ name:'Chrome Web Store', cat:'market', use:'Find outdated extensions', desc:'Find popular extensions that are outdated or poorly rated.' },
+
+/* --- User Feedback & UX (12) --- */
+{ name:'Canny.io', cat:'feedback', use:'Feature voting boards', desc:'Public boards where users request and vote on features.' },
+{ name:'Productboard', cat:'feedback', use:'Feedback organisation', desc:'Collects feedback from many places and helps decide what to build.' },
+{ name:'Nolt.io', cat:'feedback', use:'Suggestion boards', desc:'Simple boards for users to suggest and vote on ideas.' },
+{ name:'Frill.co', cat:'feedback', use:'In-app idea widget', desc:'Adds a feedback box inside your product.' },
+{ name:'UserTesting', cat:'feedback', use:'Recorded usability tests', desc:'Watch recordings of people using a product and see where they struggle.' },
+{ name:'Maze.co', cat:'feedback', use:'Prototype testing', desc:'Tests prototypes with users before you write code.' },
+{ name:'Respondent.io', cat:'feedback', use:'Paid user interviews', desc:'Recruits people from specific jobs for paid research interviews.' },
+{ name:'Wynter', cat:'feedback', use:'B2B messaging tests', desc:'Gets feedback from business buyers on your landing page message.' },
+{ name:'Typeform', cat:'feedback', use:'Conversational surveys', desc:'Creates question-by-question surveys that are easy to answer.' },
+{ name:'Tally.so', cat:'feedback', use:'Free forms and waitlists', desc:'Makes forms and waitlists to test interest; has a free plan.' },
+{ name:'Hotjar', cat:'feedback', use:'Heatmaps and polls', desc:'Shows where visitors click and scroll, with short on-page polls.' },
+{ name:'FullStory', cat:'feedback', use:'Session behaviour analysis', desc:'Replays sessions to reveal frustrating clicks and confusing screens.' },
+
+/* --- Tech, Dev & Jobs (12) --- */
+{ name:'GitHub Trending & Issues', cat:'tech', use:'Open source demand', desc:'Popular repositories and issues show what developers need.' },
+{ name:'HN Algolia Search', cat:'tech', use:'Search Hacker News', desc:'Search old Hacker News discussions for missing tools and complaints.' },
+{ name:'Stack Overflow Trends', cat:'tech', use:'Developer technology trends', desc:'Shows which technologies developers are asking about over time.' },
+{ name:'npm Trends', cat:'tech', use:'Package downloads', desc:'Compares package downloads to show which libraries are growing.' },
+{ name:'BuiltWith', cat:'tech', use:'Website tech stacks', desc:'Shows the technologies a website uses, helpful for finding customers.' },
+{ name:'Wappalyzer', cat:'tech', use:'Detect site technology', desc:'A browser tool that identifies the software behind a website.' },
+{ name:'LinkedIn Job Boards', cat:'tech', use:'Repetitive work in job posts', desc:'Job posts reveal repetitive work that software could automate.' },
+{ name:'Indeed Hiring Lab', cat:'tech', use:'Labour shortage data', desc:'Hiring research that points to industries short of workers.' },
+{ name:'Crunchbase', cat:'tech', use:'Startup funding', desc:'Shows which startups and sectors are receiving funding.' },
+{ name:'PitchBook', cat:'tech', use:'Private market data', desc:'Detailed data on private companies, deals and investment.' },
+{ name:'Google Patents', cat:'tech', use:'Patent research', desc:'Search patents to see existing inventions and expired protection.' },
+{ name:'Upwork Job Feed', cat:'tech', use:'Paid freelance requests', desc:'Paid job requests show tasks people will pay to have solved.' }
+];
+
+const URLS=['gummysearch.com', 'syften.com', 'f5bot.com', 'sparktoro.com', 'brand24.com', 'mention.com', 'subredditstats.com', 'anvaka.github.io/sayit/', 'www.social-searcher.com', 'buzzsumo.com', 'awario.com', 'www.hootsuite.com', 'x.com/search-advanced', 'ideapicker.io', 'www.g2.com', 'www.capterra.com', 'www.trustradius.com', 'www.getapp.com', 'appfollow.io', 'sensortower.com', 'sensortower.com', 'apps.shopify.com', 'www.trustpilot.com', 'www.amazon.com', 'chattermill.com', 'reviewmeta.com', 'trends.google.com', 'meetglimpse.com', 'treendly.com', 'trends.pinterest.com', 'answerthepublic.com', 'alsoasked.com', 'questiondb.io', 'surferseo.com/keyword-surfer-extension/', 'ahrefs.com/keywords-explorer', 'lowfruits.io', 'keywordchef.com', 'www.semrush.com', 'www.spyfu.com', 'www.similarweb.com', 'explodingtopics.com', 'trends.vc', 'trends.co', 'www.starterstory.com', 'www.failory.com', 'www.nichepursuits.com', 'undertheradar.io', 'kern.al', 'www.ideabrowser.com', 'nugget.one', '?', '?', 'www.ycombinator.com/rfs', 'www.producthunt.com', 'validatorai.com', 'www.dimeadozen.ai', 'preuve.ai', 'founderpal.ai', '?', 'ideabuddy.com', 'vizologi.com', 'www.kraftful.com', 'www.enterpret.com', '?', 'www.perplexity.ai', 'claude.ai', 'apify.com', 'acquire.com', 'flippa.com', 'empireflippers.com', 'microns.io', 'tinyacquisitions.com', 'quietlight.com', 'bigideasdb.com', 'trustmrr.com', 'www.indiehackers.com', 'appsumo.com', 'gumroad.com/discover', 'chromewebstore.google.com', 'canny.io', 'www.productboard.com', 'nolt.io', 'frill.co', 'www.usertesting.com', 'maze.co', 'www.respondent.io', 'wynter.com', 'www.typeform.com', 'tally.so', 'www.hotjar.com', 'www.fullstory.com', 'github.com/trending', 'hn.algolia.com', 'trends.stackoverflow.co', 'npmtrends.com', 'builtwith.com', 'www.wappalyzer.com', 'www.linkedin.com/jobs/', 'www.hiringlab.org', 'www.crunchbase.com', 'pitchbook.com', 'patents.google.com', 'www.upwork.com'];
+TOOLS.forEach((t,i)=>t.url=URLS[i]==='?'?'https://www.google.com/search?q='+encodeURIComponent(t.name+' official website'):'https://'+URLS[i]);
+/* key: [name, words, picks, colour, keywords] */
+const C={
+social:['Social & Reddit','Listen|to people.',['F5Bot','Syften','SparkToro'],'#d7263d','social reddit community forum hacker news mention alert listening audience pain point complaint'],
+reviews:['Reviews & Churn','Read the|reviews.',['G2','Capterra','AppFollow'],'#ffc43d','review rating churn complaint missing feature product flaw customer service'],
+search:['Search & SEO','See what|they search.',['Ahrefs Keywords Explorer','Semrush','Google Trends'],'#ff8a1f','seo search keyword google ranking rank traffic trend backlink ads blog competitor'],
+ideas:['Idea Databases','Borrow a|spark.',['Exploding Topics','Starter Story','IdeaBrowser'],'#f6dfc8','idea startup business trend niche saas case study founder failure launch side project'],
+ai:['AI Tools','Think with|AI.',['Perplexity Pro','Claude Projects','ValidatorAI'],'#ffa45c','ai artificial intelligence chatbot gpt llm automation research analysis scraping business plan'],
+market:['Marketplaces & Revenue','Follow the|money.',['Acquire.com','TrustMRR','Flippa'],'#f28b82','buy sell marketplace revenue income money mrr profit acquisition earning extension template'],
+feedback:['User Feedback & UX','Ask your|users.',['Canny.io','Hotjar','UserTesting'],'#ffe08a','feedback ux ui user testing interview survey form waitlist heatmap prototype feature request'],
+tech:['Tech, Dev & Jobs','Watch the|builders.',['GitHub Trending & Issues','HN Algolia Search','BuiltWith'],'#d9c3ae','tech developer coding code github open source api npm job hiring freelance funding patent stack']};
+const TOPICS=[
+['marketing',['marketing','market','promote','promotion','audience','customer','reach','social media','content','brand','advertising','follower','growth'],['SparkToro','BuzzSumo','Semrush','Brand24','Mention','Awario','SpyFu','Similarweb']],
+['validation',['validate','validation','test idea','demand','waitlist','survey','feasibility'],['Tally.so','Respondent.io','Preuve AI','Wynter','Maze.co','ValidatorAI','CheckMyIdea','Typeform']],
+['competitors',['competitor','competition','rival','compare','alternative'],['Similarweb','SpyFu','BuiltWith','Mention','Semrush','Wappalyzer','GetApp']],
+['app research',['app','mobile','android','ios','play store','app store','download','game'],['AppFollow','Sensor Tower','Chrome Web Store','App Annie (data.ai)','Shopify App Store']]];
+const STOP=new Set('a an the best tool tools for i my me need want to of and or find show how with help in on is some please good'.split(' '));
+const $=id=>document.getElementById(id);
+const norm=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const stem=w=>w.length>3&&!/(ss|us|is)$/.test(w)?w.replace(/ies$/,'y').replace(/s$/,''):w;
+const words=s=>norm(s).split(' ').filter(Boolean).map(stem);
+/* one typo allowed for words of 5+ letters */
+function near(a,b){if(a===b)return true;if(a.length<5||Math.abs(a.length-b.length)>1||a[0]!==b[0])return false;let i=0;while(a[i]===b[i])i++;
+return a.slice(i+1)===b.slice(i+1)||a.slice(i+1)===b.slice(i)||a.slice(i)===b.slice(i+1)||(a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2))}
+const hasPhrase=(q,p)=>{const w=words(p);return q.some((_,i)=>w.every((x,j)=>q[i+j]&&near(q[i+j],x)))};
+function find(raw){
+  const all=words(raw),q=all.filter(w=>!STOP.has(w)),plain=norm(raw),score=new Map(),add=(t,n)=>score.set(t,(score.get(t)||0)+n);
+  if(!plain)return[];
+  const byName=n=>TOOLS.find(t=>t.name===n);
+  TOOLS.forEach(t=>{const nm=norm(t.name);
+    if(nm===plain||nm.replace(/ /g,'')===plain.replace(/ /g,''))add(t,10000);
+    else if(plain.length>2&&(' '+nm).includes(' '+plain))add(t,5000);
+    const text=words(t.name+' '+t.use+' '+t.desc);
+    q.forEach(w=>{if(text.some(x=>near(w,x)))add(t,10)});});
+  for(const [k,c] of Object.entries(C)){
+    const hits=c[4].split(' ').map(stem).filter(x=>q.some(w=>near(w,x))).length+(hasPhrase(all,c[0])?3:0);
+    if(!hits)continue;
+    TOOLS.filter(t=>t.cat===k).forEach(t=>add(t,hits*5));
+    c[2].forEach((n,i)=>add(byName(n),hits*(60-i*10)));
+  }
+  TOPICS.forEach(([,keys,picks])=>{const hits=keys.filter(k=>hasPhrase(all,k)).length;
+    if(hits)picks.forEach((n,i)=>add(byName(n),hits*(200-i*10)))});
+  return [...score].sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
+}
+let list=[],shown=13;
+const card=(t,pick)=>`<article class="tool${pick?' pick':''}">${pick?'<strong>Our pick</strong>':''}<h3>${t.name}</h3><p class="use">${t.use}</p><p class="desc">${t.desc}</p><a class="btn visit" href="${t.url}" target="_blank" rel="noopener noreferrer" aria-label="${t.url.includes('google.com/search')?'Search for':'Visit'} ${t.name}">${t.url.includes('google.com/search')?'Search on Google':'Visit website'} ↗</a></article>`;
+function draw(){
+  $('grid').innerHTML=list.slice(0,shown).map((t,i)=>card(t,i===0)).join('');
+  $('more').style.display=list.length>shown?'':'none';
+}
+function run(text,label){
+  const q=text.trim();$('results').style.display=q?'block':'none';if(!q)return;
+  const cat=Object.keys(C).find(k=>label===k);
+  list=cat?[...C[cat][2].map(n=>TOOLS.find(t=>t.name===n)),...TOOLS.filter(t=>t.cat===cat&&!C[cat][2].includes(t.name))]:find(q);
+  shown=13;
+  $('rtitle').textContent=list.length?'Results for “'+q+'”':'No match found';
+  $('status').textContent=list.length?list.length+' tools found':'Try marketing, SEO, AI, survey or a tool name.';
+  draw();
+}
+const go=()=>$('results').scrollIntoView();
+let timer;$('q').addEventListener('input',e=>{clearTimeout(timer);timer=setTimeout(()=>run(e.target.value),150)});
+$('form').addEventListener('submit',e=>{e.preventDefault();clearTimeout(timer);run($('q').value);if($('q').value.trim())go()});
+$('more').onclick=()=>{shown+=12;draw()};
+['Marketing','SEO','AI','Ideas','Validation','Competitors','App research','Feedback'].forEach(n=>{
+  const b=document.createElement('button');b.type='button';b.className='btn light';b.textContent=n;
+  b.onclick=()=>{$('q').value=n;run(n);go()};$('quick').append(b)});
+Object.entries(C).forEach(([k,c])=>{
+  const b=document.createElement('button');b.type='button';b.className='poster';b.style.setProperty('--c',c[3]);
+  const [x,y]=c[1].split('|');
+  b.innerHTML=`<span>${c[0]}</span><b>${x}<em>${y}</em></b><span>${TOOLS.filter(t=>t.cat===k).length} tools ↗</span>`;
+  b.onclick=()=>{$('q').value=c[0];run(c[0],k);go()};$('posters').append(b)});
+function theme(d){document.documentElement.classList.toggle('dark',d);$('theme').textContent=d?'Light':'Dark'}
+let saved;try{saved=localStorage.getItem('idea-finder-theme')}catch(e){}
+theme(saved==='dark');
+$('theme').onclick=()=>{const d=!document.documentElement.classList.contains('dark');theme(d);try{localStorage.setItem('idea-finder-theme',d?'dark':'light')}catch(e){}};
+</script>
+</body>
+</html>
